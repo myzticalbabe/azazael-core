@@ -11,10 +11,10 @@
 psutil==7.2.2
 
 # ML/Numeric (ORCHESTRATION/ml_platforms, SYSTEZ_ML, worm training)
-numpy==2.5.4
+numpy==2.5.5
 
 # Config
-PyYAML>=6.0
+PyYAML>=6.0.4
 
 # === Optional: Dev Dependencies (install with: pip install -e ".[dev]") ===
 # See packages/azazael-core/pyproject.toml for full [project.optional-dependencies]
